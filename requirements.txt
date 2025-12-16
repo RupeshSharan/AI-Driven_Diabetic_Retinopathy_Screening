@@ -1,0 +1,12 @@
+tensorflow>=2.13
+streamlit
+numpy
+pillow
+opencv-python
+matplotlib
+scikit-learn
+pandas
+seaborn
+plotly
+requests
+flask
